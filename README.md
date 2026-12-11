@@ -8,5 +8,4 @@
 
 2026年9月23日：v1.5.0 发布
 
-其中，kovshpkrod、oldspluskr、kovqxzbfyzq三个set下的ips需要配合以下dll运行：https://pan.baidu.com/s/1JRuJZD-J6heW-5_AIXxUEw 提取码: 8kqu
-（此链接也包括了上述三个rom的更新，因涉及rom文件，所以采用网盘形式，未上传至Github）
+已知严重BUG：2026年下半年之后的fbas，运行部分扩容PGM的ips会有花屏问题，待模拟器作者修复
